@@ -1,6 +1,22 @@
 {
-  "date": "2026-11-28T07:57:51.546Z",
+  "date": "2026-11-28T20:13:46.967Z",
   "articles": [
+    {
+      "id": "mx0ulkgm7wb6twcyrrd",
+      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Sat, 28 Nov 2026 09:45:33 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
+    },
     {
       "id": "mx04b8ap5ws56waagqk",
       "title": "« “GTA VI” joue un rôle de déclencheur » : pourquoi la PlayStation 5 est en rupture de stock",
@@ -816,25 +832,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
       "readTime": 1,
       "originalUrl": "https://openai.com/business/customer-stories/clay-plugins-openai"
-    },
-    {
-      "id": "mwv9rmq05trt9andm6d",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Research",
-      "tags": [],
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/business/customer-stories/intentful-dots"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-11-28T07:57:51.546Z",
-  "edition": 817
+  "lastUpdated": "2026-11-28T20:13:46.967Z",
+  "edition": 818
 }
