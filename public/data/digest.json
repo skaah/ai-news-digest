@@ -1,6 +1,372 @@
 {
-  "date": "2026-12-03T07:39:53.376Z",
+  "date": "2026-12-04T07:59:56.582Z",
   "articles": [
+    {
+      "id": "mx8p0y890rse0v098l8",
+      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Hardware",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 05:28:03 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+    },
+    {
+      "id": "mx8p0ynwf3srryuhk0v",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Policy",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.04372"
+    },
+    {
+      "id": "mx8p0ynxcggusmrcuff",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "AI Safety"
+      ],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.04420"
+    },
+    {
+      "id": "mx8p0ynxzhcz1ja9hmm",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.04441"
+    },
+    {
+      "id": "mx8p0ynxpr0jw69whze",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.04464"
+    },
+    {
+      "id": "mx8p0ynyqlvuicsa8rf",
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.04470"
+    },
+    {
+      "id": "mx8p10t8my88nzfun3",
+      "title": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+      "summary": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande mais nié avoir été informé d’un quelconque risque...",
+      "source": {
+        "name": "Le Monde Tech",
+        "url": "https://www.lemonde.fr",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
+      },
+      "category": "Policy",
+      "tags": [
+        "Nvidia"
+      ],
+      "publishedAt": "Fri, 04 Dec 2026 05:28:26 +0100",
+      "imageUrl": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html"
+    },
+    {
+      "id": "mx8p0xbp0wghl6lyb1yo",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "...",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co",
+        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "id": "mx8p0wggyqsjcg398c",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes....",
+      "source": {
+        "name": "MIT News AI",
+        "url": "https://news.mit.edu",
+        "favicon": "https://www.google.com/s2/favicons?domain=news.mit.edu&sz=64"
+      },
+      "category": "Research",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 17:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+      "readTime": 1,
+      "originalUrl": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+    },
+    {
+      "id": "mx8p0wghxiaguhvevap",
+      "title": "Seeing the future with enterprise AI",
+      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems....",
+      "source": {
+        "name": "MIT News AI",
+        "url": "https://news.mit.edu",
+        "favicon": "https://www.google.com/s2/favicons?domain=news.mit.edu&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 16:35:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+    },
+    {
+      "id": "mx8p11v445f6r5b157q",
+      "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
+      "summary": "...",
+      "source": {
+        "name": "Maddyness",
+        "url": "https://www.maddyness.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.maddyness.com&sz=64"
+      },
+      "category": "Policy",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 17:48:44 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/"
+    },
+    {
+      "id": "mx8p11d4qjdjejnhwx",
+      "title": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est devenu l’ennemi public numéro un sur X",
+      "summary": "...",
+      "source": {
+        "name": "Numerama",
+        "url": "https://www.numerama.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.numerama.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 16:47:23 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html"
+    },
+    {
+      "id": "mx8p10t9ezuz6ohl3gs",
+      "title": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
+      "summary": "Le PDG de Nvidia est auditionné devant la commission bancaire du Sénat sur le scandale mêlant adultère, espionnage et contrebande qui remue l’entreprise américaine depuis plus d’un mois....",
+      "source": {
+        "name": "Le Monde Tech",
+        "url": "https://www.lemonde.fr",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
+      },
+      "category": "Hardware",
+      "tags": [
+        "Nvidia"
+      ],
+      "publishedAt": "Thu, 03 Dec 2026 17:18:48 +0100",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html"
+    },
+    {
+      "id": "mx8p0y89wutke6zdgwi",
+      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "Nvidia"
+      ],
+      "publishedAt": "Thu, 03 Dec 2026 16:11:33 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/"
+    },
+    {
+      "id": "mx8p0xbqzk5xbtnth9",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "...",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co",
+        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 15:55:32 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "id": "mx8p11v46ft6350qhdo",
+      "title": "Emmanuel Macron à Adopt AI : «L’Europe n’a pas d’autre choix que d’être dans la course à l’IA»",
+      "summary": "...",
+      "source": {
+        "name": "Maddyness",
+        "url": "https://www.maddyness.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.maddyness.com&sz=64"
+      },
+      "category": "Policy",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 14:23:12 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.maddyness.com/2026/12/03/emmanuel-macron-a-adopt-ai-leurope-na-pas-dautre-choix-que-detre-dans-la-course-a-lia/"
+    },
+    {
+      "id": "mx8p0w1lpa000jzvn7l",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in...",
+      "source": {
+        "name": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+    },
+    {
+      "id": "mx8p0w1mmelwb615zs",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw...",
+      "source": {
+        "name": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+    },
+    {
+      "id": "mx8p0wvtefmvjyxvxuk",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation....",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "OpenAI"
+      ],
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "id": "mx8p0wvsq67reokne4j",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short....",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "AI Safety"
+      ],
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "id": "mx8p0y8ay591wigpds",
+      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "Nvidia"
+      ],
+      "publishedAt": "Thu, 03 Dec 2026 08:52:35 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/"
+    },
+    {
+      "id": "mx8p0wvu7xfd6me30nb",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands....",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+      },
+      "category": "Policy",
+      "tags": [],
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800",
+      "readTime": 1,
+      "originalUrl": "https://openai.com/business/customer-stories/pillsbury"
+    },
     {
       "id": "mx78vespeyqwtmpenhf",
       "title": "Robotique : la startup Enchanted Tools placée en liquidation judiciaire",
@@ -478,371 +844,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800",
       "readTime": 1,
       "originalUrl": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html"
-    },
-    {
-      "id": "mx5j583vustojtl7y",
-      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-      "summary": "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine....",
-      "source": {
-        "name": "Le Monde Tech",
-        "url": "https://www.lemonde.fr",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
-      },
-      "category": "Policy",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 18:02:28 +0100",
-      "imageUrl": "https://images.unsplash.com/photo-1575517111839-3a3843ee7f5d?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html"
-    },
-    {
-      "id": "mx5j548rjs0kowmb9rg",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Product",
-      "tags": [
-        "OpenAI"
-      ],
-      "publishedAt": "Tue, 01 Dec 2026 16:30:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1550009158-9ebf690be655?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/index/openai-aws-reinvent-2026"
-    },
-    {
-      "id": "mx5j55q896c1x0vlo26",
-      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "Multimodal"
-      ],
-      "publishedAt": "Tue, 01 Dec 2026 16:09:13 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/"
-    },
-    {
-      "id": "mx5j54qyoos83pbg5ek",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Research",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 15:56:55 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/allenai/dr-tulu2"
-    },
-    {
-      "id": "mx5j54qz1jab8bxeoas",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 15:50:26 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-    },
-    {
-      "id": "mx5j53c3ht659hvbxul",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu...",
-      "source": {
-        "name": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 15:00:00 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-    },
-    {
-      "id": "mx5j53c4pcpiq53wil",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f...",
-      "source": {
-        "name": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
-      },
-      "category": "Product",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 13:00:00 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
-    },
-    {
-      "id": "mx5j53c4wy6jnwold4",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne...",
-      "source": {
-        "name": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-    },
-    {
-      "id": "mx5j53c5twl0oudcivc",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshe...",
-      "source": {
-        "name": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
-      },
-      "category": "Research",
-      "tags": [
-        "Anthropic"
-      ],
-      "publishedAt": "Tue, 01 Dec 2026 10:25:16 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-    },
-    {
-      "id": "mx5j55q83r3zaro45k3",
-      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "LLM"
-      ],
-      "publishedAt": "Tue, 01 Dec 2026 07:23:55 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/"
-    },
-    {
-      "id": "mx5j55q9a8h4ueeu6c",
-      "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "Anthropic"
-      ],
-      "publishedAt": "Tue, 01 Dec 2026 06:15:49 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/"
-    },
-    {
-      "id": "mx5j583wc229qlsease",
-      "title": "« Top 5 des suppléments pour perdre 18 kilos » : derrière les publicités « minceur » omniprésentes sur Internet, les pratiques douteuses d’une entreprise lituanienne",
-      "summary": "En partenariat avec plusieurs médias internationaux, « Le Monde » lève le voile sur Kilo, une entreprise lituanienne qui génère des centaines de millions d’euros de chiffre d’affaires grâce à des annonces douteuses pour perdre du poids....",
-      "source": {
-        "name": "Le Monde Tech",
-        "url": "https://www.lemonde.fr",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
-      },
-      "category": "Funding",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 07:00:06 +0100",
-      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.lemonde.fr/pixels/article/2026/12/01/top-5-des-supplements-pour-perdre-18-kg-derriere-les-publicites-minceur-omnipresentes-sur-internet-les-pratiques-douteuses-d-une-entreprise-lituanienne_6817146_4408996.html"
-    },
-    {
-      "id": "mx5j5679d916ogz3n6j",
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "summary": "...",
-      "source": {
-        "name": "ArXiv cs.AI",
-        "url": "https://arxiv.org",
-        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://arxiv.org/abs/2611.38066"
-    },
-    {
-      "id": "mx5j567ataq1ptul1v",
-      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "summary": "...",
-      "source": {
-        "name": "ArXiv cs.AI",
-        "url": "https://arxiv.org",
-        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
-      },
-      "category": "Product",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1550009158-9ebf690be655?w=800",
-      "readTime": 1,
-      "originalUrl": "https://arxiv.org/abs/2611.38092"
-    },
-    {
-      "id": "mx5j567aod6nllrhago",
-      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
-      "summary": "...",
-      "source": {
-        "name": "ArXiv cs.AI",
-        "url": "https://arxiv.org",
-        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://arxiv.org/abs/2611.38105"
-    },
-    {
-      "id": "mx5j567an3vt9fzgoo",
-      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
-      "summary": "...",
-      "source": {
-        "name": "ArXiv cs.AI",
-        "url": "https://arxiv.org",
-        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://arxiv.org/abs/2611.38107"
-    },
-    {
-      "id": "mx5j567a9lylh1elx57",
-      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-      "summary": "...",
-      "source": {
-        "name": "ArXiv cs.AI",
-        "url": "https://arxiv.org",
-        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://arxiv.org/abs/2611.38108"
-    },
-    {
-      "id": "mx42r30fe3jtg8b7cfe",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Mon, 30 Nov 2026 22:15:02 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-    },
-    {
-      "id": "mx42r205lwltmuboul",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education....",
-      "source": {
-        "name": "MIT News AI",
-        "url": "https://news.mit.edu",
-        "favicon": "https://www.google.com/s2/favicons?domain=news.mit.edu&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Mon, 30 Nov 2026 16:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
-    },
-    {
-      "id": "mx42r7ytscl4pbz5z",
-      "title": "IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique",
-      "summary": "...",
-      "source": {
-        "name": "Maddyness",
-        "url": "https://www.maddyness.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.maddyness.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Mon, 30 Nov 2026 19:00:31 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/"
-    },
-    {
-      "id": "mx42r1k0mul0t3hipi",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields ...",
-      "source": {
-        "name": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-    },
-    {
-      "id": "mx42r1k1c9besv9jpys",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factori...",
-      "source": {
-        "name": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-03T07:39:53.376Z",
-  "edition": 824
+  "lastUpdated": "2026-12-04T07:59:56.582Z",
+  "edition": 825
 }
