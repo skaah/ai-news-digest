@@ -1,6 +1,41 @@
 {
-  "date": "2026-12-05T07:57:41.427Z",
+  "date": "2026-12-05T20:38:02.569Z",
   "articles": [
+    {
+      "id": "mxavjpesq43mez7x1ch",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Sat, 05 Dec 2026 15:18:20 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+    },
+    {
+      "id": "mxavjnxbpy33gkb4qd",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected....",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
     {
       "id": "mx9gs6m8blw2aafszc5",
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -801,48 +836,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/"
-    },
-    {
-      "id": "mx78vdw2mdr39af3on",
-      "title": "Des caméras pour détecter les émotions et des robots qui traquent la nudité : la surveillance algorithmique fait salon en Chine",
-      "summary": "La vidéosurveillance appuyée par l’IA était au cœur des technologies présentées par plus d’un millier d’exposants de toutes tailles, au Security Expo, le salon de la sécurité publique à Pékin....",
-      "source": {
-        "name": "Le Monde Tech",
-        "url": "https://www.lemonde.fr",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "Robotics"
-      ],
-      "publishedAt": "Wed, 02 Dec 2026 12:00:05 +0100",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.lemonde.fr/economie/article/2026/12/02/en-chine-la-surveillance-algorithmique-generalisee-fait-salon-entre-cameras-detectant-les-emotions-robots-patrouilleurs-autonomes-et-detecteurs-de-drones_6817532_3234.html"
-    },
-    {
-      "id": "mx78valbdzc22lt6ec9",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "OpenAI",
-        "Anthropic",
-        "Google",
-        "Microsoft"
-      ],
-      "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-05T07:57:41.427Z",
-  "edition": 827
+  "lastUpdated": "2026-12-05T20:38:02.569Z",
+  "edition": 828
 }
