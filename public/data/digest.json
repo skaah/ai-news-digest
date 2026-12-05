@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04T20:56:55.995Z",
+  "date": "2026-12-05T07:57:41.427Z",
   "articles": [
     {
       "id": "mx9gs6m8blw2aafszc5",
@@ -202,6 +202,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800",
       "readTime": 1,
       "originalUrl": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html"
+    },
+    {
+      "id": "mxa4dv4b323bty0yks",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more....",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
       "id": "mx8p0xbp0wghl6lyb1yo",
@@ -824,27 +840,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-    },
-    {
-      "id": "mx78valbv14j12t45ue",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "OpenAI"
-      ],
-      "publishedAt": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/index/expanding-our-salesforce-partnership"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-04T20:56:55.995Z",
-  "edition": 826
+  "lastUpdated": "2026-12-05T07:57:41.427Z",
+  "edition": 827
 }
