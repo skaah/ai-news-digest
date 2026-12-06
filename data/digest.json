@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-05T20:38:02.569Z",
+  "date": "2026-12-06T07:44:03.701Z",
   "articles": [
+    {
+      "id": "mxbjc8vvw93dsfs47i",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Sun, 06 Dec 2026 04:15:25 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+    },
     {
       "id": "mxavjpesq43mez7x1ch",
       "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
@@ -820,25 +836,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/"
-    },
-    {
-      "id": "mx78vbyr1xzieekxviu",
-      "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 13:17:04 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-05T20:38:02.569Z",
-  "edition": 828
+  "lastUpdated": "2026-12-06T07:44:03.701Z",
+  "edition": 829
 }
