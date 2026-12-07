@@ -1,6 +1,90 @@
 {
-  "date": "2026-12-06T20:39:16.072Z",
+  "date": "2026-12-07T08:26:55.242Z",
   "articles": [
+    {
+      "id": "mxd0b8crrac0yxqr04g",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "LLM"
+      ],
+      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.06323"
+    },
+    {
+      "id": "mxd0b8csvzpntk0aqo",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "LLM"
+      ],
+      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.06327"
+    },
+    {
+      "id": "mxd0b8csozi1lz5jhu8",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.06334"
+    },
+    {
+      "id": "mxd0b8ctsl03khis138",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.06341"
+    },
+    {
+      "id": "mxd0b8ctvtnfpkbk54g",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "summary": "...",
+      "source": {
+        "name": "ArXiv cs.AI",
+        "url": "https://arxiv.org",
+        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://arxiv.org/abs/2612.06345"
+    },
     {
       "id": "mxcb18ldhq4l799kae",
       "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
@@ -752,91 +836,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://openai.com/business/customer-stories/leave-a-nest"
-    },
-    {
-      "id": "mx78veb5o1jlzrypoth",
-      "title": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
-      "summary": "...",
-      "source": {
-        "name": "Numerama",
-        "url": "https://www.numerama.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.numerama.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 16:53:58 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html"
-    },
-    {
-      "id": "mx78vdw2g7oe5abci5c",
-      "title": "Les appels à interdire la vente des peluches, poupées et robots animés par IA se multiplient",
-      "summary": "Les voix en faveur d’une régulation plus ferme, voire d’une interdiction, des peluches et poupées mues par intelligence artificielle se multiplient, en France comme à l’étranger....",
-      "source": {
-        "name": "Le Monde Tech",
-        "url": "https://www.lemonde.fr",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
-      },
-      "category": "Policy",
-      "tags": [
-        "Robotics"
-      ],
-      "publishedAt": "Wed, 02 Dec 2026 17:46:23 +0100",
-      "imageUrl": "https://images.unsplash.com/photo-1575517111839-3a3843ee7f5d?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.lemonde.fr/pixels/article/2026/12/02/les-jouets-animes-par-ia-de-plus-en-plus-decries-pour-leurs-risques-de-dependance-des-enfants-ou-sur-la-vie-privee_6817583_4408996.html"
-    },
-    {
-      "id": "mx78vb0hjdiqneul7bi",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 15:59:23 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/allenai/molmoweb2"
-    },
-    {
-      "id": "mx78vb0hm4po2pea17",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 15:06:47 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    },
-    {
-      "id": "mx78vbyqn066oeloakd",
-      "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 14:24:20 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-06T20:39:16.072Z",
-  "edition": 830
+  "lastUpdated": "2026-12-07T08:26:55.242Z",
+  "edition": 831
 }
