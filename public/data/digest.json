@@ -1,6 +1,72 @@
 {
-  "date": "2026-12-07T08:26:55.242Z",
+  "date": "2026-12-08T02:13:26.368Z",
   "articles": [
+    {
+      "id": "mxe2eohu37qfxy7ip92",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear...",
+      "source": {
+        "name": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+    },
+    {
+      "id": "mxe2eup6x7gx504qd6",
+      "title": "3 jours au Grand Palais et une édition américaine : Adopt AI veut s’élargir en 2027",
+      "summary": "...",
+      "source": {
+        "name": "Maddyness",
+        "url": "https://www.maddyness.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.maddyness.com&sz=64"
+      },
+      "category": "Policy",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 14:54:40 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1575517111839-3a3843ee7f5d?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.maddyness.com/2026/12/07/3-jours-au-grand-palais-et-une-edition-americaine-adopt-ai-veut-selargir-en-2027/"
+    },
+    {
+      "id": "mxe2eowy0wzii3i6e0c",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth. ...",
+      "source": {
+        "name": "MIT News AI",
+        "url": "https://news.mit.edu",
+        "favicon": "https://www.google.com/s2/favicons?domain=news.mit.edu&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 09:00:00 -0500",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    },
+    {
+      "id": "mxe2eohvyh0y3mcjgca",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ...",
+      "source": {
+        "name": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "OpenAI"
+      ],
+      "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    },
     {
       "id": "mxd0b8crrac0yxqr04g",
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
@@ -84,6 +150,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
       "readTime": 1,
       "originalUrl": "https://arxiv.org/abs/2612.06345"
+    },
+    {
+      "id": "mxe2epwkl64pzboib7",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "...",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co",
+        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://huggingface.co/blog/harness-adapters-for-all"
     },
     {
       "id": "mxcb18ldhq4l799kae",
@@ -752,93 +834,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
       "readTime": 1,
       "originalUrl": "https://arxiv.org/abs/2612.02621"
-    },
-    {
-      "id": "mx78vdw2izqnvjlh5fr",
-      "title": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, affirme un cadre de l’entreprise",
-      "summary": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de la société, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale....",
-      "source": {
-        "name": "Le Monde Tech",
-        "url": "https://www.lemonde.fr",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
-      },
-      "category": "Policy",
-      "tags": [
-        "Nvidia"
-      ],
-      "publishedAt": "Thu, 03 Dec 2026 03:59:45 +0100",
-      "imageUrl": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html"
-    },
-    {
-      "id": "mx78vesp76jy9ow32ma",
-      "title": "Huit géants industriels européens, dont Mistral, s'engagent sur des projets «pour gagner la course à l'IA»",
-      "summary": "...",
-      "source": {
-        "name": "Maddyness",
-        "url": "https://www.maddyness.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.maddyness.com&sz=64"
-      },
-      "category": "Policy",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 23:16:16 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/"
-    },
-    {
-      "id": "mx78vbyqkkwiudcr1i",
-      "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 20:27:53 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/"
-    },
-    {
-      "id": "mx78val93f1g9qp85uv",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Research",
-      "tags": [
-        "OpenAI"
-      ],
-      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/index/the-demand-for-frontier-intelligence"
-    },
-    {
-      "id": "mx78vala6bjxr7p4c5p",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/business/customer-stories/leave-a-nest"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-07T08:26:55.242Z",
-  "edition": 831
+  "lastUpdated": "2026-12-08T02:13:26.368Z",
+  "edition": 832
 }
