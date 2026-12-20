@@ -1,6 +1,24 @@
 {
-  "date": "2026-12-20T12:31:08.780Z",
+  "date": "2026-12-20T21:43:23.533Z",
   "articles": [
+    {
+      "id": "mxwdhjvhbmx5lfuuqi",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "OpenAI"
+      ],
+      "publishedAt": "Sun, 20 Dec 2026 15:20:41 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"
+    },
     {
       "id": "mxvtrfox4mf6kanvi2f",
       "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
@@ -834,25 +852,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-    },
-    {
-      "id": "mxs477psl9jrgl8xsi",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/smolswarm"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-20T12:31:08.780Z",
-  "edition": 855
+  "lastUpdated": "2026-12-20T21:43:23.533Z",
+  "edition": 856
 }
