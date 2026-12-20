@@ -1,6 +1,43 @@
 {
-  "date": "2026-12-20T05:13:19.416Z",
+  "date": "2026-12-20T12:31:08.780Z",
   "articles": [
+    {
+      "id": "mxvtrfox4mf6kanvi2f",
+      "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
+      "summary": "...",
+      "source": {
+        "name": "Numerama",
+        "url": "https://www.numerama.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.numerama.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [
+        "Anthropic"
+      ],
+      "publishedAt": "Sun, 20 Dec 2026 10:40:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html"
+    },
+    {
+      "id": "mxvtrcvnr84de4bxwlo",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Research",
+      "tags": [
+        "Google",
+        "LLM"
+      ],
+      "publishedAt": "Sun, 20 Dec 2026 06:17:58 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+    },
     {
       "id": "mxuxg17ytlzngldt8wq",
       "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
@@ -813,45 +850,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://huggingface.co/blog/smolswarm"
-    },
-    {
-      "id": "mxrl6o03aozzlgwvkz",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand....",
-      "source": {
-        "name": "OpenAI News",
-        "url": "https://openai.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "OpenAI"
-      ],
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://openai.com/business/customer-stories/perfectted"
-    },
-    {
-      "id": "mxqmjuei8fqv79du6a8",
-      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [
-        "Google"
-      ],
-      "publishedAt": "Wed, 16 Dec 2026 15:27:54 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-20T05:13:19.416Z",
-  "edition": 854
+  "lastUpdated": "2026-12-20T12:31:08.780Z",
+  "edition": 855
 }
