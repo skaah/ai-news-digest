@@ -1,6 +1,24 @@
 {
-  "date": "2026-12-22T23:14:41.096Z",
+  "date": "2026-12-23T06:10:55.290Z",
   "articles": [
+    {
+      "id": "mxzqi069pm70vrpyl4",
+      "title": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
+      "summary": "Les autorités américaines ont pu déterminer que ces produits, sous embargo, avaient été acheminés en Iran via l’Asie du Sud-Est et la Chine grâce à des intermédiaires....",
+      "source": {
+        "name": "Le Monde Tech",
+        "url": "https://www.lemonde.fr",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
+      },
+      "category": "Policy",
+      "tags": [
+        "Nvidia"
+      ],
+      "publishedAt": "Wed, 23 Dec 2026 00:56:31 +0100",
+      "imageUrl": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html"
+    },
     {
       "id": "mxzbmlxmbesh186ydgq",
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
@@ -836,25 +854,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
       "readTime": 1,
       "originalUrl": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
-    },
-    {
-      "id": "mxszrlmgfzeok6pax3t",
-      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "summary": "...",
-      "source": {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com",
-        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Fri, 18 Dec 2026 11:58:44 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
-      "readTime": 1,
-      "originalUrl": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-22T23:14:41.096Z",
-  "edition": 861
+  "lastUpdated": "2026-12-23T06:10:55.290Z",
+  "edition": 862
 }
