@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-25T06:18:33.171Z",
+  "date": "2026-12-25T18:46:46.680Z",
   "articles": [
+    {
+      "id": "my3cdqz103zh0cgftc09",
+      "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+      "summary": "Donald Trump a annoncé, jeudi, qu’il promulguerait cette loi, dont il redoute pourtant lui-même les conséquences. Le texte limite encore davantage l’accès de la Chine aux puces américaines, mais aussi à certaines technologies-clés venues d’autres pays....",
+      "source": {
+        "name": "Le Monde Tech",
+        "url": "https://www.lemonde.fr",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.lemonde.fr&sz=64"
+      },
+      "category": "Policy",
+      "tags": [],
+      "publishedAt": "Fri, 25 Dec 2026 15:43:55 +0100",
+      "imageUrl": "https://images.unsplash.com/photo-1575517111839-3a3843ee7f5d?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html"
+    },
     {
       "id": "my2lnh4mgg975eiqzdj",
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
@@ -819,25 +835,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
       "readTime": 1,
       "originalUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-    },
-    {
-      "id": "mxxzemrdgewt27j4eeb",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "...",
-      "source": {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co",
-        "favicon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
-      "readTime": 1,
-      "originalUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-25T06:18:33.171Z",
-  "edition": 868
+  "lastUpdated": "2026-12-25T18:46:46.680Z",
+  "edition": 869
 }
