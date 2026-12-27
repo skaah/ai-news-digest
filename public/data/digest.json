@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-26T21:58:33.663Z",
+  "date": "2026-12-27T05:55:41.328Z",
   "articles": [
+    {
+      "id": "my5fprr4uu99hv5u95",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "summary": "...",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com",
+        "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64"
+      },
+      "category": "Industry",
+      "tags": [],
+      "publishedAt": "Sun, 27 Dec 2026 05:43:54 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800",
+      "readTime": 1,
+      "originalUrl": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
+    },
     {
       "id": "my4yo8u77yk97jty3p5",
       "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
@@ -817,25 +833,9 @@
       "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
       "readTime": 1,
       "originalUrl": "https://arxiv.org/abs/2612.31466"
-    },
-    {
-      "id": "mxysd0g4a95ei5wk1c",
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "summary": "...",
-      "source": {
-        "name": "ArXiv cs.AI",
-        "url": "https://arxiv.org",
-        "favicon": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=64"
-      },
-      "category": "Industry",
-      "tags": [],
-      "publishedAt": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800",
-      "readTime": 1,
-      "originalUrl": "https://arxiv.org/abs/2612.31511"
     }
   ],
   "totalArticles": 50,
-  "lastUpdated": "2026-12-26T21:58:33.663Z",
-  "edition": 872
+  "lastUpdated": "2026-12-27T05:55:41.327Z",
+  "edition": 873
 }
